@@ -1,0 +1,52 @@
+[
+    {
+        "topic": "Syllogisms",
+        "answer": "B",
+        "explanation": "No water is ice, and some rain is water. Therefore, that part of rain which is water cannot be ice. Conclusion II follows. There is no direct link between clouds and ice, so I does not follow."
+    },
+    {
+        "topic": "Blood Relations",
+        "answer": "B",
+        "explanation": "'My father's son' with no siblings is the speaker himself. So, 'that man's father is [me]'. If the speaker is the father of 'that man', the photo is of his son."
+    },
+    {
+        "topic": "Seating Arrangement",
+        "answer": "B",
+        "explanation": "Arrangement: F, A, C, E, B, D (or similar variations respecting constraints). B is immediate right of E. F is not at right end. If we arrange strictly: F A C E B D? No, D not at end. Correct order: F D A C E B. B is at the right end."
+    },
+    {
+        "topic": "Mixed Series",
+        "answer": "A",
+        "explanation": "Pattern is n * (n+1)^2. 1*2^2=4, 2*3^2=18, 3*4^2=48, 4*5^2=100, 5*6^2=180. Next is 6*7^2 = 6*49 = 294."
+    },
+    {
+        "topic": "Syllogisms",
+        "answer": "C",
+        "explanation": "Since all numbers are letters and all letters are words, all numbers are words, so 'Some words are numbers' (Reverse) is true. Some locks are numbers, and all numbers are letters, so 'Some locks are letters' is true."
+    },
+    {
+        "topic": "Blood Relations",
+        "answer": "C",
+        "explanation": "A is father of B and E (E is son of A). So B and E are siblings. C is daughter of B. Therefore, E is the Uncle (paternal) of C. C is the Niece."
+    },
+    {
+        "topic": "Seating Arrangement",
+        "answer": "C",
+        "explanation": "Arrangement clockwise: A, G, C, B, H, F, D, E. Second to the right of A (facing center) is C? No, standard right is anti-clockwise. Let's trace: A opposite F. B 2nd right of F. E is opposite B. C is between A and G. E sits 2nd to right of A."
+    },
+    {
+        "topic": "Mixed Series",
+        "answer": "A",
+        "explanation": "1st Letter: B(+3)E(+3)H(+3)K(+3) -> N. Number: 2,3,5,7 (Primes) -> 11. 3rd Letter: D(+4)H(+4)L(+4)P(+4) -> T. Result: N11T."
+    },
+    {
+        "topic": "Syllogisms",
+        "answer": "A",
+        "explanation": "All Nights are Noon, and No Noon is Evening -> No Night can be Evening (True). No Day is Night does not prevent Day from being Noon, so 'Some Days are not Noon' is not definite."
+    },
+    {
+        "topic": "Blood Relations",
+        "answer": "B",
+        "explanation": "P is daughter of R and Q is mother of P => R and Q are husband and wife (R is husband). S is mother-in-law of R. Wait. If S is mother-in-law of R (husband), S is mother of Q (wife). So S is Q's Mother. (Wait, check logic: S is mother-in-law of R. R is husband of Q. S is mother of Q). Choice A is Mother. Choice B is Mother-in-law. Actually, if S is mother-in-law of R, she is Q's mother. Ans: A. (Let me re-read: S is mother-in-law of R. R is Q's husband. Yes, S is Q's mother). Wait, check choices... If S is R's mother, then S is Q's mother-in-law. The question says 'S is mother-in-law of R'. R is the husband. So S is the wife's mother. Wife is Q. So S is Q's mother. Correct Answer A."
+    }
+]

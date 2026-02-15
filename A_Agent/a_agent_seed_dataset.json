@@ -1,0 +1,26 @@
+[
+  {
+    "topic": "Syllogism",
+    "question": "All pens are pencils. All pencils are boxes. Which conclusion follows?",
+    "choices": [
+      "A) All pens are boxes",
+      "B) Some boxes are pens",
+      "C) Both A and B",
+      "D) Neither"
+    ],
+    "answer": "C",
+    "reasoning": "Pens are pencils and pencils are boxes, so pens must be boxes."
+  },
+  {
+    "topic": "Syllogism",
+    "question": "Some cats are dogs. All dogs are animals. Which conclusion follows?",
+    "choices": [
+      "A) Some cats are animals",
+      "B) All animals are dogs",
+      "C) Both",
+      "D) None"
+    ],
+    "answer": "A",
+    "reasoning": "Some cats are dogs and all dogs are animals."
+  }
+]

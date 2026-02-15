@@ -1,0 +1,92 @@
+[
+    {
+        "question": "Statements: All clouds are rain. Some rain is water. No water is ice.\nConclusions:\nI. Some clouds are ice.\nII. Some rain is not ice.",
+        "choices": [
+            "A) Only conclusion I follows",
+            "B) Only conclusion II follows",
+            "C) Both conclusions follow",
+            "D) Neither conclusion follows"
+        ]
+    },
+    {
+        "question": "Pointing to a photograph, a man said, 'I have no brother or sister, but that man's father is my father's son.' Whose photograph was it?",
+        "choices": [
+            "A) His own",
+            "B) His son",
+            "C) His father",
+            "D) His nephew"
+        ]
+    },
+    {
+        "question": "Six friends A, B, C, D, E, and F are sitting in a row facing North. C is sitting between A and E. D is not at the end. B is sitting at the immediate right of E. F is not at the right end. Who is at the right end?",
+        "choices": [
+            "A) A",
+            "B) B",
+            "C) E",
+            "D) D"
+        ]
+    },
+    {
+        "question": "Find the missing term in the series: 4, 18, 48, 100, 180, ?",
+        "choices": [
+            "A) 294",
+            "B) 216",
+            "C) 240",
+            "D) 300"
+        ]
+    },
+    {
+        "question": "Statements: Some keys are locks. Some locks are numbers. All numbers are letters. All letters are words.\nConclusions:\nI. Some words are numbers.\nII. Some locks are letters.",
+        "choices": [
+            "A) Only conclusion I follows",
+            "B) Only conclusion II follows",
+            "C) Both conclusions follow",
+            "D) Neither conclusion follows"
+        ]
+    },
+    {
+        "question": "A is the father of B. C is the daughter of B. D is the brother of B. E is the son of A. What is the relationship between C and E?",
+        "choices": [
+            "A) Brother and Sister",
+            "B) Cousins",
+            "C) Niece and Uncle",
+            "D) Uncle and Aunt"
+        ]
+    },
+    {
+        "question": "Eight people are sitting around a circular table facing the center. A is opposite F. B is second to the right of F. C is between A and G. H is second to the left of G. E is not a neighbor of B. Who sits second to the right of A?",
+        "choices": [
+            "A) C",
+            "B) H",
+            "C) E",
+            "D) D"
+        ]
+    },
+    {
+        "question": "Find the next term: B2D, E3H, H5L, K7P, ?",
+        "choices": [
+            "A) N11T",
+            "B) N13T",
+            "C) M11T",
+            "D) N11S"
+        ]
+    },
+    {
+        "question": "Statements: No Day is Night. All Nights are Noon. No Noon is Evening.\nConclusions:\nI. No Night is Evening.\nII. Some Days are not Noon.",
+        "choices": [
+            "A) Only conclusion I follows",
+            "B) Only conclusion II follows",
+            "C) Both conclusions follow",
+            "D) Neither conclusion follows"
+        ]
+    },
+    {
+        "question": "Q is the mother of P. P is the daughter of R. S is the mother-in-law of R. How is S related to Q?",
+        "choices": [
+            "A) Mother",
+            "B) Mother-in-law",
+            "C) Sister",
+            "D) Grandmother"
+        ]
+    }
+]

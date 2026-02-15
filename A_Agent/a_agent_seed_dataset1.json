@@ -1,0 +1,197 @@
+[
+  {
+    "id": 1,
+    "category": "Syllogism",
+    "difficulty": "Advanced",
+    "logic_type": "Only-a-few & Possibility",
+    "question": "Statements: (1) Only a few Screens are Keyboards. (2) All Keyboards are Monitors. (3) No Monitor is a Speaker. Conclusions: I. All Screens being Monitors is a possibility. II. Some Keyboards are Speakers.",
+    "options": [
+      "Only I follows",
+      "Only II follows",
+      "Both I and II follow",
+      "Neither I nor II follows"
+    ],
+    "answer": "Only I follows",
+    "reasoning": "From Statement 1, 'Only a few' implies Some are and Some are not. However, the 'Some' part of Screens that are Keyboards are already Monitors (from St 2). The remaining Screens can also potentially be Monitors. Conclusion II is impossible because all Keyboards are Monitors, and no Monitor can be a Speaker."
+  },
+  {
+    "id": 2,
+    "category": "Seating Arrangement",
+    "difficulty": "Advanced",
+    "logic_type": "Circular-Facing-Variable",
+    "question": "Eight people (A through H) sit around a circle. A faces the center and sits third to the right of B. B faces away from the center. C sits immediate left of A. If four people face the center and four face away, and D is opposite A facing away, what is C's position relative to B?",
+    "options": [
+      "Second to the right",
+      "Third to the left",
+      "Immediate right",
+      "Fourth to the left"
+    ],
+    "answer": "Second to the right",
+    "reasoning": "Place B facing out. A is 3rd right of B (Counter-clockwise). C is immediate left of A (A faces in, so C is to A's right in a clockwise sense). Mapping the coordinates shows C is two spots away from B in a clockwise direction."
+  },
+  {
+    "id": 3,
+    "category": "Blood Relations",
+    "difficulty": "Advanced",
+    "logic_type": "Coded-Logic",
+    "question": "If 'P @ Q' means P is the mother of Q; 'P # Q' means P is the husband of Q; 'P $ Q' means P is the sister of Q. Which expression proves 'K is the maternal aunt of M'?",
+    "options": [
+      "K $ L @ M",
+      "K @ L $ M",
+      "M # L $ K",
+      "K $ L # M"
+    ],
+    "answer": "K $ L @ M",
+    "reasoning": "L @ M means L is the mother of M. K $ L means K is the sister of L. Therefore, K is the sister of M's mother, making her the maternal aunt."
+  },
+  {
+    "id": 4,
+    "category": "Mixed Series",
+    "difficulty": "Advanced",
+    "logic_type": "Alphanumeric-Step-Increment",
+    "question": "Find the next term: Z1A, X4D, V9G, T16J, ?",
+    "options": [
+      "R25M",
+      "S25L",
+      "R20M",
+      "Q25N"
+    ],
+    "answer": "R25M",
+    "reasoning": "Letters 1: Z(-2)X(-2)V(-2)T(-2)R. Numbers: 1, 4, 9, 16 (Squares of 1,2,3,4) next is 25. Letters 2: A(+3)D(+3)G(+3)J(+3)M."
+  },
+  {
+    "id": 5,
+    "category": "Critical Reasoning",
+    "difficulty": "Advanced",
+    "logic_type": "Statement-Assumption",
+    "question": "Statement: 'The company will offer a 20% bonus to employees who complete the project by December.' Assumptions: I. The employees are capable of completing the project by December. II. Bonus acts as an incentive for timely completion.",
+    "options": [
+      "Only I is implicit",
+      "Only II is implicit",
+      "Both I and II are implicit",
+      "Neither is implicit"
+    ],
+    "answer": "Both I and II are implicit",
+    "reasoning": "An offer is only made if the offerer assumes it is possible to achieve (I) and that the reward will motivate the behavior (II)."
+  },
+  {
+    "id": 6,
+    "category": "Direction Sense",
+    "difficulty": "Advanced",
+    "logic_type": "Pythagorean-Triplet",
+    "question": "A man walks 8km North, turns right and walks 12km, then turns right and walks 13km. Finally, he turns right and walks 24km. How far is he from the starting point?",
+    "options": [
+      "13km",
+      "15km",
+      "17km",
+      "20km"
+    ],
+    "answer": "13km",
+    "reasoning": "Vertical displacement: 8 (North) - 13 (South) = -5. Horizontal displacement: 12 (East) - 24 (West) = -12. Distance = sqrt(5^2 + 12^2) = sqrt(25 + 144) = 13."
+  },
+  {
+    "id": 7,
+    "category": "Puzzle",
+    "difficulty": "Advanced",
+    "logic_type": "Conditional-Elimination",
+    "question": "Three boxes (P, Q, R) contain a ball (Red, Blue, Green). P does not have the Red ball. Q has the Blue ball. What is in box R?",
+    "options": [
+      "Red",
+      "Blue",
+      "Green",
+      "Cannot be determined"
+    ],
+    "answer": "Red",
+    "reasoning": "Q = Blue. P is not Red, so P must be Green. Therefore, R must contain the Red ball."
+  },
+  {
+    "id": 8,
+    "category": "Syllogism",
+    "difficulty": "Advanced",
+    "logic_type": "Negative-Relation",
+    "question": "Statements: (1) All Cups are Saucers. (2) No Saucer is a Spoon. (3) Some Spoons are Forks. Conclusions: I. No Cup is a Spoon. II. Some Forks are not Saucers.",
+    "options": [
+      "Only I follows",
+      "Only II follows",
+      "Both I and II follow",
+      "Neither follows"
+    ],
+    "answer": "Both I and II follow",
+    "reasoning": "Since all Cups are inside Saucers and no Saucer is a Spoon, I is true. Since the part of Forks that are Spoons cannot be Saucers, II is also true."
+  },
+  {
+    "id": 9,
+    "category": "Coding-Decoding",
+    "difficulty": "Advanced",
+    "logic_type": "Reverse-Alphabet-Shift",
+    "question": "If 'ORANGE' is coded as 'PUZOHK', what is the code for 'APPLE'?",
+    "options": [
+      "BRSPJ",
+      "BQSNH",
+      "BQRLI",
+      "CQTMK"
+    ],
+    "answer": "BQSNH",
+    "reasoning": "The pattern is +1, +2, +3, +4, +5, +6. A+1=B, P+2=Q, P+3=S, L+4=N, E+5=H."
+  },
+  {
+    "id": 10,
+    "category": "Data Sufficiency",
+    "difficulty": "Advanced",
+    "logic_type": "Comparative-Logic",
+    "question": "Who is the tallest among P, Q, R, S? (1) P is taller than Q and R. (2) S is taller than P.",
+    "options": [
+      "Statement 1 alone",
+      "Statement 2 alone",
+      "Both 1 and 2 together",
+      "Insufficient data"
+    ],
+    "answer": "Both 1 and 2 together",
+    "reasoning": "Statement 1 tells us P > Q, R. Statement 2 tells us S > P. Combining them gives S > P > (Q, R), making S the tallest."
+  },
+  {
+    "id": 11,
+    "category": "Number Series",
+    "difficulty": "Advanced",
+    "logic_type": "Prime-Gap",
+    "question": "Find the next term: 2, 3, 5, 7, 11, 13, ?",
+    "options": [
+      "15",
+      "17",
+      "19",
+      "21"
+    ],
+    "answer": "17",
+    "reason": "The series follows the sequence of prime numbers."
+  },
+  {
+    "id": 12,
+    "category": "Seating Arrangement",
+    "difficulty": "Advanced",
+    "logic_type": "Linear-Constraint",
+    "question": "Seven people A-G sit in a row facing North. A sits exactly in the middle. D is to the immediate left of G. C is at an extreme end. If E is second to the right of A, who sits at the other extreme end?",
+    "options": [
+      "F",
+      "G",
+      "B",
+      "Cannot be determined"
+    ],
+    "answer": "Cannot be determined",
+    "reasoning": "While A and E are fixed, C could be at either the left or right end. Without more info on F, B, or G's absolute positions, the opposite end remains ambiguous."
+  },
+  {
+    "id": 13,
+    "category": "Logical Continuity",
+    "difficulty": "Advanced",
+    "logic_type": "Cause-and-Effect",
+    "question": "Statement I: The state government has increased the road tax. Statement II: There has been a 15% rise in private vehicle registrations. Relationship?",
+    "options": [
+      "I is cause, II is effect",
+      "II is cause, I is effect",
+      "Both are independent causes",
+      "Both are effects of independent causes"
+    ],
+    "answer": "Both are effects of independent causes",
+    "reasoning": "Increasing tax does not cause more registrations (it usually deters them). They are likely driven by separate factors like budget deficits and economic growth."
+  }
+]

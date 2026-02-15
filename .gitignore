@@ -1,0 +1,29 @@
+hf_cache/
+hf_models/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+
+# Training Checkpoints & LoRA Adapters
+*_outputs/
+AgentQ_*/
+checkpoint-*/
+
+# Python & Jupyter Caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Unsloth Specific
+unsloth_compiled_cache/
+
+# Evaluator Outputs
+outputs/
+questions.json
+filtered_questions.json
+AgentA_*/
+a_agent/finetuned_qwen_model/
+A_Agent/data/final/AgentA_Qwen14B_Finetuned/
